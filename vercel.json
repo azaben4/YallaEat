@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/search-restaurants",
+      "destination": "/api/search-restaurants"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ]
+}
